@@ -1,0 +1,4 @@
+{"appId":"com.glowupquest.app","appName":"GlowUp Quest","webDir":"www","backgroundColor":"#070b1f",
+"android":{"backgroundColor":"#070b1f"},
+"plugins":{"SplashScreen":{"launchShowDuration":1800,"launchAutoHide":true,"backgroundColor":"#070b1f","showSpinner":false,"androidScaleType":"CENTER_CROP"},
+"StatusBar":{"style":"DARK","backgroundColor":"#070b1f"}}}
